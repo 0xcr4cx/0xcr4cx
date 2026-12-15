@@ -8,8 +8,6 @@
 
 I learn security by building things, breaking them, and working out what the logs say happened.
 
-**On the bench now:** an [Active Directory lab](https://github.com/0xcr4cx/ad-splunk-soc-lab) that sends Windows and Sysmon logs to Splunk. It's still a work in progress, and so is most of what's here. I document it as I go.
-
 **Working with:** Splunk, Sysmon, Suricata, Active Directory, Kali Linux, GNS3, Python
 
 **Looking for:** a Tier 1 SOC Analyst role in or around Edinburgh. I hold CompTIA Security+.
